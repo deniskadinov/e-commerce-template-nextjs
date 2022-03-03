@@ -68,6 +68,8 @@ $products-gutter: 10px !default;
 
 	&__image {
 		.img {
+			line-height: 0;
+
 			> span {
 				//might be it is not a good idea:
 				overflow: visible !important;
@@ -83,6 +85,13 @@ $products-gutter: 10px !default;
 
 	&__offer {
 		margin: 0 0 15px;
+	}
+
+	&__to-cart {
+		align-items: center;
+		display: flex;
+		justify-content: center;
+		min-height: 38px;
 	}
 
 	&__price {
